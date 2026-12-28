@@ -9,6 +9,10 @@
 
 ---
 
+## 2026-12-28 更新 1 篇新论文
+- [ ] **[cs.CV]** [SyncTAP: Tracking Any Point from Unsynchronized Multi-View Videos](https://arxiv.org/abs/2612.36259v1) *by Semyeong Yu et al. (2026-12-22)* - _Multi-view 3D point tracking is an important prior to understand dynamic 3D scenes, but typically assumes temporally aligned input videos. Even small time offsets collapse the underlying epipolar geometry, disrupting cross-view feature aggregation and severely degrading tracking performance. We propose SyncTAP, the first unified tracking framework that jointly estimates sub-frame per-view time offsets and high-fidelity one-to-one correspondent 2D/3D trajectories from unsynchronized multi-view vi..._
+
+
 ## 2026-12-27 更新 4 篇新论文
 - [ ] **[cs.CV]** [EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding](https://arxiv.org/abs/2612.40991v1) *by Zijia Song et al. (2026-12-24)* - _Emotion recognition and understanding require integrating expressions, behaviors, and scene context to interpret subtle, complex affective cues. However, existing emotion vision-language models (VLMs) are constrained by single-pass forward inference, limiting fine-grained perception and deep reasoning. We therefore propose EmoLoop, a looped VLM that expands representation and reasoning depth via parameter-shared internal iteration without adding backbone layer parameters. Based on inter-layer re..._
 - [ ] **[cs.CL]** [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183v1) *by Pengan Chen et al. (2026-12-24)* - _Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games. Existing streaming VLMs perceive sequentially and write once: the trigger-then-decode loop decodes every update from scratch; each update costs a full serial decoding pass, and premature or redundant outputs accumulate. We introduce LiveDraft, a training-free inference framework that reformulates streaming..._
